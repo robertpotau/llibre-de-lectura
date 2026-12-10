@@ -2,6 +2,13 @@
 
 Format: `vMAJOR.MINOR.PATCH`. Cada canvi publicat puja la versió.
 
+## v1.12.0 — 2026-12-10
+
+- **Novè llibre: *En Pinotxo, el titella de fusta*** (Carlo Collodi, *Le avventure di Pinocchio*, 1883; Gutenberg #52484, ed. Bemporad 1902, domini públic). **Primer llibre traduït directament de l'italià.** Llibre sencer: els 36 capítols originals en 21 capítols del joc (c1601–c1621), tres nivells, 805 cartes (203 de frase feta), repte per capítol, repte final de 21 preguntes i carta especial. Il·lustracions de Carlo Chiostri (1902). Sense àudio (veu de l'ordinador).
+- 21 agents traductors en paral·lel i **3 voltes de revisió** (llengua, fidelitat a l'italià, cartes) amb verificació de cada troballa: 146 + 40 + 29 correccions de substància; registre a `data/pinotxo/revisio/`. Detall a `CANVIS_2026-12-10_v1.12.md`.
+- El lector mostra «Original (IT)» i `lang="it"` quan el llibre té `idioma: "it"` a `src/llibres.js`. `revisa_llibre.py` accepta diàlegs amb guió llarg a l'original. Motius de carta nous (nas, fusta, grill, ruc, tauró, circ…).
+- Marca de versió dels CSS/JS a `?v=1.12.0`.
+
 ## v1.11.0 — 2026-11-22
 
 - **Vuitè llibre: *L'illa del tresor*** (R. L. Stevenson, *Treasure Island*, Gutenberg #120, domini públic): edició escolar en 15 capítols en tres nivells (c701–c715; 15 dels 34 capítols de l'original, sencers), 598 cartes (113 de frase feta), repte per capítol, repte final de 15 preguntes i carta especial. Il·lustracions de Georges Roux (1885) i Walter Paget (1899); c711 sense il·lustració. Sense àudio (veu de l'ordinador).
