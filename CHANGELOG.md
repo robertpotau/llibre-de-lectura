@@ -2,6 +2,12 @@
 
 Format: `vMAJOR.MINOR.PATCH`. Cada canvi publicat puja la versió.
 
+## v1.13.0 — 2026-12-11
+
+- **Desè llibre: *Una nadala de fantasmes*** (Charles Dickens, *A Christmas Carol*, 1843; Gutenberg #46, domini públic). Llibre sencer: les 5 «staves» en 11 capítols del joc (c1701–c1711), tres nivells, 511 cartes (94 de frase feta), repte per capítol, repte final d'11 preguntes i carta especial. Il·lustracions de John Leech (1843) i, als capítols 4, 7 i 9, d'Arthur Rackham (1915). Sense àudio (veu de l'ordinador).
+- 11 agents traductors i **2 voltes de revisió** amb verificació de cada troballa: ≈ 85 + 22 correccions; registre a `data/nadal/revisio/`. Detall a `CANVIS_2026-12-11_v1.13.md`.
+- *Històries de la jungla* c507: «enmudir» → «emmudir». Motius de carta nous (fantasma, cadena, neu, indiot, púding…). Marca de versió dels CSS/JS a `?v=1.13.0`.
+
 ## v1.12.0 — 2026-12-10
 
 - **Novè llibre: *En Pinotxo, el titella de fusta*** (Carlo Collodi, *Le avventure di Pinocchio*, 1883; Gutenberg #52484, ed. Bemporad 1902, domini públic). **Primer llibre traduït directament de l'italià.** Llibre sencer: els 36 capítols originals en 21 capítols del joc (c1601–c1621), tres nivells, 805 cartes (203 de frase feta), repte per capítol, repte final de 21 preguntes i carta especial. Il·lustracions de Carlo Chiostri (1902). Sense àudio (veu de l'ordinador).
