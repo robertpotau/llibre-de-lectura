@@ -2,6 +2,13 @@
 
 Format: `vMAJOR.MINOR.PATCH`. Cada canvi publicat puja la versió.
 
+## v1.14.0 — 2026-12-12
+
+- **Onzè llibre: *Anna de les Teules Verdes*** (L. M. Montgomery, *Anne of Green Gables*, 1908; Gutenberg #45, domini públic). Edició escolar en 13 capítols del joc (c1401–c1413; 11 capítols de l'original), tres nivells, 417 cartes (97 de frase feta), repte per capítol, repte final de 13 preguntes i carta especial. Títol escollit per Robert. Il·lustracions antigues de domini públic a 10 capítols (coberta de George Gibbs 1908, gravats de Doré i Homer, pintures d'Inness, Whistler, Sargent, Homer, Cassatt, Van Gogh i Cézanne). Sense àudio (veu de l'ordinador).
+- 13 agents traductors, nivell Prudent reescrit a 9 capítols (era idèntic al Valent) i **2 voltes de revisió**; registre a `data/anne/revisio/`. Detall a `CANVIS_2026-12-12_v1.14.md`.
+- **Il·lustracions noves en altres llibres:** *Peter Pan i la Wendy* passa de 2 a 14 capítols il·lustrats (dibuixos d'Oliver Herford de *The Peter Pan Alphabet*, 1907, i Arthur Rackham, 1906); *Històries de la jungla* c506 (J. C. Dollman, 1903) i c507 (J. L. Kipling, 1895). Crèdits de gravat actualitzats (també *Una nadala de fantasmes*, amb Rackham).
+- Motius de carta nous (llacet, pastanaga, gerd, lliri, narcís…). Marca de versió dels CSS/JS a `?v=1.14.0`.
+
 ## v1.13.0 — 2026-12-11
 
 - **Desè llibre: *Una nadala de fantasmes*** (Charles Dickens, *A Christmas Carol*, 1843; Gutenberg #46, domini públic). Llibre sencer: les 5 «staves» en 11 capítols del joc (c1701–c1711), tres nivells, 511 cartes (94 de frase feta), repte per capítol, repte final d'11 preguntes i carta especial. Il·lustracions de John Leech (1843) i, als capítols 4, 7 i 9, d'Arthur Rackham (1915). Sense àudio (veu de l'ordinador).
