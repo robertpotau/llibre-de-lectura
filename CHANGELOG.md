@@ -2,6 +2,12 @@
 
 Format: `vMAJOR.MINOR.PATCH`. Cada canvi publicat puja la versió.
 
+## v1.15.0 — 2026-12-13
+
+- **Dotzè llibre: *El jardí amagat*** (F. H. Burnett, *The Secret Garden*, 1911; Gutenberg #113, domini públic). Edició escolar en 13 capítols del joc (c1101–c1113; 11 capítols de l'original), tres nivells, 583 cartes (123 de frase feta), repte per capítol, repte final de 13 preguntes i carta especial. Títol propi. Il·lustracions de domini públic a 11 capítols: Maria Louise Kirk (1911), Charles Robinson (1912) i obres d'època (North, Egg, Wimperis, Thorburn, Sargent, Klimt). Sense àudio (veu de l'ordinador).
+- 13 agents traductors, Temerari enriquit al c1111 i **2 voltes de revisió** (≈ 130 + 9 correccions verificades); registre a `data/jardi/revisio/`. Detall a `CANVIS_2026-12-13_v1.15.md`.
+- Eines: `tools/prova_reptes.py` (prova completa de reptes per a qualsevol llibre); `tools/prova_llibre.py` en mode lleuger. Motius de carta nous (llavor, heura, landa, pit-roig, guineu, flauta…). Marca de versió dels CSS/JS a `?v=1.15.0`.
+
 ## v1.14.0 — 2026-12-12
 
 - **Onzè llibre: *Anna de les Teules Verdes*** (L. M. Montgomery, *Anne of Green Gables*, 1908; Gutenberg #45, domini públic). Edició escolar en 13 capítols del joc (c1401–c1413; 11 capítols de l'original), tres nivells, 417 cartes (97 de frase feta), repte per capítol, repte final de 13 preguntes i carta especial. Títol escollit per Robert. Il·lustracions antigues de domini públic a 10 capítols (coberta de George Gibbs 1908, gravats de Doré i Homer, pintures d'Inness, Whistler, Sargent, Homer, Cassatt, Van Gogh i Cézanne). Sense àudio (veu de l'ordinador).
