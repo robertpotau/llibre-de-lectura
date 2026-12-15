@@ -2,6 +2,10 @@
 
 Format: `vMAJOR.MINOR.PATCH`. Cada canvi publicat puja la versió.
 
+## v1.15.1 — 2026-12-15
+
+- **Racó de lectura (mode lleuger): els llibres ja no surten dels prestatges.** Amb 12 llibres disponibles, tots anaven a la lleixa de dalt i els últims quedaven fora de la fusta, «flotant». Ara els disponibles es reparteixen entre les dues lleixes (els d'«aviat» van al final de la de baix) i cada lleixa ajusta l'amplada de les tapes perquè no passi de 420 px, de manera que hi caben més llibres en el futur. Provat en horitzontal i en mòbil, sense errors a la consola. Marca de versió dels CSS/JS a `?v=1.15.1`.
+
 ## v1.15.0 — 2026-12-13
 
 - **Dotzè llibre: *El jardí amagat*** (F. H. Burnett, *The Secret Garden*, 1911; Gutenberg #113, domini públic). Edició escolar en 13 capítols del joc (c1101–c1113; 11 capítols de l'original), tres nivells, 583 cartes (123 de frase feta), repte per capítol, repte final de 13 preguntes i carta especial. Títol propi. Il·lustracions de domini públic a 11 capítols: Maria Louise Kirk (1911), Charles Robinson (1912) i obres d'època (North, Egg, Wimperis, Thorburn, Sargent, Klimt). Sense àudio (veu de l'ordinador).
