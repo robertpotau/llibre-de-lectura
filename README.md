@@ -1,10 +1,17 @@
 # Llibre de lectura — Biblioteca màgica
 
+<!-- fitxa-projecte 2026-12-19 -->
+> **What:** Reading game in Catalan (1r-2n ESO): public-domain classics in 3 levels, with audio  
+> **Status:** published  
+> **Where:** `_Claude projects\web-jocs\biblioteca-magica` (personal Drive). Before 2026-12-19: `llibre-de-lectura` in personal Drive  
+> **Published:** https://robertpotau.github.io/games/biblioteca-magica/
+<!-- /fitxa-projecte -->
+
 Joc de lectura per a alumnat de **1r i 2n d'ESO**: capítols de llibres clàssics en **domini públic**, traduïts al català i adaptats a tres nivells, amb veu, vocabulari marcat i cartes col·leccionables. La portada és una biblioteca en 3D plena de llibres.
 
-**Versió actual: v1.15.0 (2026-12-13)** · dotze llibres: ***Alícia al País de les Meravelles*** (Lewis Carroll, 12 capítols, amb àudio als capítols 1–7), ***El Príncep Feliç i altres contes*** (Oscar Wilde), ***Contes perquè sí*** (*Just So Stories*, Rudyard Kipling), ***Alícia a l'altra banda del mirall*** (Lewis Carroll), ***La Dorothy i el mag d'Oz*** (L. Frank Baum), ***Històries de la jungla*** (Rudyard Kipling), ***Peter Pan i la Wendy*** (J. M. Barrie), ***L'illa del tresor*** (R. L. Stevenson), ***En Pinotxo, el titella de fusta*** (Carlo Collodi), ***Una nadala de fantasmes*** (*A Christmas Carol*, Charles Dickens), ***Anna de les Teules Verdes*** (*Anne of Green Gables*, L. M. Montgomery) i ***El jardí amagat*** (*The Secret Garden*, Frances Hodgson Burnett). Els capítols sense àudio es poden escoltar amb la veu de l'ordinador.
+**Versió actual: v1.16.0 (2026-12-21)** · tretze llibres: ***Alícia al País de les Meravelles*** (Lewis Carroll, 12 capítols, amb àudio als capítols 1–7), ***El Príncep Feliç i altres contes*** (Oscar Wilde), ***Contes perquè sí*** (*Just So Stories*, Rudyard Kipling), ***Alícia a l'altra banda del mirall*** (Lewis Carroll), ***La Dorothy i el mag d'Oz*** (L. Frank Baum), ***Històries de la jungla*** (Rudyard Kipling), ***Peter Pan i la Wendy*** (J. M. Barrie), ***L'illa del tresor*** (R. L. Stevenson), ***En Pinotxo, el titella de fusta*** (Carlo Collodi), ***Una nadala de fantasmes*** (*A Christmas Carol*, Charles Dickens), ***Anna de les Teules Verdes*** (*Anne of Green Gables*, L. M. Montgomery), ***El jardí amagat*** (*The Secret Garden*, Frances Hodgson Burnett) i ***La reina de les neus i altres contes*** (Hans Christian Andersen). Els capítols sense àudio es poden escoltar amb la veu de l'ordinador.
 
-> *English summary:* a Catalan-language reading game for lower-secondary students. Public-domain classics (now twelve books, from *Alice's Adventures in Wonderland* to *Treasure Island*, *Pinocchio*, *A Christmas Carol*, *Anne of Green Gables* and *The Secret Garden*), translated into Catalan in three levels, with narration (synthetic voices on some chapters, the browser voice elsewhere), highlighted vocabulary, mini-challenges and collectible word cards. Runs entirely in the browser, no server and no data collection. All rights reserved (see [LICENSE](LICENSE)).
+> *English summary:* a Catalan-language reading game for lower-secondary students. Public-domain classics (now thirteen books, from *Alice's Adventures in Wonderland* to *Treasure Island*, *Pinocchio*, *A Christmas Carol*, *Anne of Green Gables*, *The Secret Garden* and Andersen's *The Snow Queen* and other tales), translated into Catalan in three levels, with narration (synthetic voices on some chapters, the browser voice elsewhere), highlighted vocabulary, mini-challenges and collectible word cards. Runs entirely in the browser, no server and no data collection. All rights reserved (see [LICENSE](LICENSE)).
 
 ## Què inclou
 

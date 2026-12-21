@@ -2,6 +2,11 @@
 
 Format: `vMAJOR.MINOR.PATCH`. Cada canvi publicat puja la versió.
 
+## v1.16.0 — 2026-12-21
+
+- **Tretzè llibre: *La reina de les neus i altres contes*** (H. C. Andersen; traducció anglesa de H. B. Paull, 1872, Gutenberg #27200, domini públic). 14 capítols (c2101–c2114): *La reina de les neus* sencera i set contes més (*L'aneguet lleig*, *El soldadet de plom*, *El vestit nou de l'emperador*, *La princesa i el pèsol*, *La nena dels llumins*, *El rossinyol* i *La Polzeta*). Tres nivells, 505 cartes (92 de frase feta), repte per capítol, repte final de 14 preguntes i carta especial. Il·lustracions antigues a tots els capítols (W. Heath Robinson, Vilhelm Pedersen, Hans Tegner). Sense àudio (veu de l'ordinador).
+- **2 voltes de revisió** (≈ 130 + 19 correccions verificades). Detall a `CANVIS_2026-12-21_v1.16.md`. Marca de versió dels CSS/JS a `?v=1.16.0`.
+
 ## v1.15.1 — 2026-12-15
 
 - **Racó de lectura (mode lleuger): els llibres ja no surten dels prestatges.** Amb 12 llibres disponibles, tots anaven a la lleixa de dalt i els últims quedaven fora de la fusta, «flotant». Ara els disponibles es reparteixen entre les dues lleixes (els d'«aviat» van al final de la de baix) i cada lleixa ajusta l'amplada de les tapes perquè no passi de 420 px, de manera que hi caben més llibres en el futur. Provat en horitzontal i en mòbil, sense errors a la consola. Marca de versió dels CSS/JS a `?v=1.15.1`.
