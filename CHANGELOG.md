@@ -2,6 +2,11 @@
 
 Format: `vMAJOR.MINOR.PATCH`. Cada canvi publicat puja la versió.
 
+## v1.17.0 — 2026-12-22
+
+- **Catorzè llibre: *En Nils i les oques salvatges*** (Selma Lagerlöf, 1906–1907; traducció anglesa de Velma Swanston Howard, Gutenberg #10935, domini públic). Edició escolar en 14 capítols (c1801–c1814), del follet que encanta en Nils fins al comiat de les oques. Tres nivells, 568 cartes (130 de frase feta), repte per capítol, repte final de 14 preguntes i carta especial. Títol propi. Il·lustracions antigues a tots els capítols (John Bauer, Bruno Liljefors, Oscar Bojesen, Märta Améen i un gravat del Rijksmuseum). Sense àudio (veu de l'ordinador).
+- 14 agents traductors, 25 paràgrafs del Temerari enriquits i **2 voltes de revisió**; registre a `data/nils/revisio/`. Detall a `CANVIS_2026-12-22_v1.17.md`. Motius de carta nous. Marca de versió dels CSS/JS a `?v=1.17.0`.
+
 ## v1.16.0 — 2026-12-21
 
 - **Tretzè llibre: *La reina de les neus i altres contes*** (H. C. Andersen; traducció anglesa de H. B. Paull, 1872, Gutenberg #27200, domini públic). 14 capítols (c2101–c2114): *La reina de les neus* sencera i set contes més (*L'aneguet lleig*, *El soldadet de plom*, *El vestit nou de l'emperador*, *La princesa i el pèsol*, *La nena dels llumins*, *El rossinyol* i *La Polzeta*). Tres nivells, 505 cartes (92 de frase feta), repte per capítol, repte final de 14 preguntes i carta especial. Il·lustracions antigues a tots els capítols (W. Heath Robinson, Vilhelm Pedersen, Hans Tegner). Sense àudio (veu de l'ordinador).
