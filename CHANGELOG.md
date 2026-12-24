@@ -2,6 +2,16 @@
 
 Format: `vMAJOR.MINOR.PATCH`. Cada canvi publicat puja la versió.
 
+## v1.19.0 — 2026-12-24
+
+- **Quinzè llibre: *La Heidi i les muntanyes*** (Johanna Spyri, *Heidi*, 1880–1881), **traduït directament de l'alemany** (Gutenberg #7500 i #7512, domini públic). Edició escolar en 16 capítols (c1901–c1916), de l'arribada a l'Alm fins que la Clara camina. Tres nivells, 643 cartes (134 de frase feta), repte per capítol, repte final de 16 preguntes i carta especial. Títol propi. Il·lustracions antigues a tots els capítols (Maria Louise Kirk, Jessie Willcox Smith i Ludwig Halauska). Sense àudio (veu de l'ordinador). Detall a `CANVIS_2026-12-24_v1.19.md`.
+
+## v1.18.0 — 2026-12-23
+
+- **Biblioteca 3D amb materials nous**, dibuixats amb un shader propi (`src/materials-3d.js`, cap imatge ni codi de tercers): fusta amb veta diferent a cada post, paret de pedra i llibres enquadernats (llom corbat, nervis, teixuets, títols i filets daurats, pàgines vistes per dalt, alguns de recolzats).
+- **Arreglat:** els llibres jugables s'encavalcaven amb els de farciment (l'espai reservat era per a 7 i n'hi ha 16). Ara es calcula segons quants n'hi ha.
+- Si l'ordinador va just (menys de 40 fps), el 3D baixa sol la resolució abans de proposar el mode lleuger. `?materials=classics` mostra els materials d'abans. Detall a `CANVIS_2026-12-23_v1.18.md`. Marca de versió dels CSS/JS a `?v=1.18.0`.
+
 ## v1.17.0 — 2026-12-22
 
 - **Catorzè llibre: *En Nils i les oques salvatges*** (Selma Lagerlöf, 1906–1907; traducció anglesa de Velma Swanston Howard, Gutenberg #10935, domini públic). Edició escolar en 14 capítols (c1801–c1814), del follet que encanta en Nils fins al comiat de les oques. Tres nivells, 568 cartes (130 de frase feta), repte per capítol, repte final de 14 preguntes i carta especial. Títol propi. Il·lustracions antigues a tots els capítols (John Bauer, Bruno Liljefors, Oscar Bojesen, Märta Améen i un gravat del Rijksmuseum). Sense àudio (veu de l'ordinador).
