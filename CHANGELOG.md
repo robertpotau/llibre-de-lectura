@@ -2,6 +2,13 @@
 
 Format: `vMAJOR.MINOR.PATCH`. Cada canvi publicat puja la versió.
 
+## v1.20.0 — 2026-12-24
+
+- **Setzè llibre: *La Irene i els follets de la mina*** (George MacDonald, *The Princess and the Goblin*, 1872; Gutenberg #708, domini públic). Edició escolar en 16 capítols (c2001–c2016). Tres nivells, 608 cartes (122 de frase feta), cançons amb rima pròpia, repte per capítol, repte final de 16 preguntes i carta especial. Títol propi. Il·lustracions antigues a 15 capítols (Jessie Willcox Smith, Maria Louise Kirk, Arthur Hughes, Carl Johan Fahlcrantz i Abraham Pether). Sense àudio (veu de l'ordinador).
+- **Arreglat a 12 llibres:** «vés» → «ves» (Ortografia de l'IEC de 2016), 85 casos, a més dels d'aquest llibre nou. `tools/diacritics.py` ara també ho detecta.
+- **Arreglat a *La Heidi*:** 133 cartes deien «Nom» encara que fossin adjectius, verbs o adverbis.
+- Detall a `CANVIS_2026-12-24_v1.20.md`.
+
 ## v1.19.0 — 2026-12-24
 
 - **Quinzè llibre: *La Heidi i les muntanyes*** (Johanna Spyri, *Heidi*, 1880–1881), **traduït directament de l'alemany** (Gutenberg #7500 i #7512, domini públic). Edició escolar en 16 capítols (c1901–c1916), de l'arribada a l'Alm fins que la Clara camina. Tres nivells, 643 cartes (134 de frase feta), repte per capítol, repte final de 16 preguntes i carta especial. Títol propi. Il·lustracions antigues a tots els capítols (Maria Louise Kirk, Jessie Willcox Smith i Ludwig Halauska). Sense àudio (veu de l'ordinador). Detall a `CANVIS_2026-12-24_v1.19.md`.
