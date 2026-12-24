@@ -2,6 +2,13 @@
 
 Format: `vMAJOR.MINOR.PATCH`. Cada canvi publicat puja la versió.
 
+## v1.21.0 — 2026-12-24
+
+- **Dissetè llibre: *La volta al món en vuitanta dies*** (Jules Verne, *Le tour du monde en quatre-vingts jours*, 1873), **traduït directament del francès** (Gutenberg #46541, domini públic). Edició escolar en 19 capítols (c2201–c2219) amb trams sencers de 33 dels 37 capítols. Tres nivells, 699 cartes (124 de frase feta), repte per capítol, repte final de 19 preguntes i carta especial. Un gravat de l'edició Hetzel (Alphonse de Neuville i Léon Benett) a cada capítol. Sense àudio (veu de l'ordinador).
+- **Arreglat a *La Heidi* i a *Els follets*:** «pertot arreu», «haig de», «picar de mans» per l'ensurt i alguna expressió més.
+- **Protocol nou (versió 2)** i eines: `tools/diccionari.py`, `tools/text_revisio.py`, `tools/prova_3d.py` i més comprovacions a `tools/revisa_llibre.py`.
+- Detall a `CANVIS_2026-12-24_v1.21.md`.
+
 ## v1.20.0 — 2026-12-24
 
 - **Setzè llibre: *La Irene i els follets de la mina*** (George MacDonald, *The Princess and the Goblin*, 1872; Gutenberg #708, domini públic). Edició escolar en 16 capítols (c2001–c2016). Tres nivells, 608 cartes (122 de frase feta), cançons amb rima pròpia, repte per capítol, repte final de 16 preguntes i carta especial. Títol propi. Il·lustracions antigues a 15 capítols (Jessie Willcox Smith, Maria Louise Kirk, Arthur Hughes, Carl Johan Fahlcrantz i Abraham Pether). Sense àudio (veu de l'ordinador).
